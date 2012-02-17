@@ -1,1 +1,3 @@
-Welcome to the LetMeWatchThis.bundle wiki!
+Current Version: 1.2
+What's new:
+* Stuff
