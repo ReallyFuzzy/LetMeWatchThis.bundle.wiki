@@ -1,4 +1,6 @@
-12.02.18.1
+12.02.28.1
 
     What's new:
-    -  Added update notfier - When an update is made available a menu option will be show at the top level of the plugin. Selecting it will take you straight to the Unsupported App Store to update.
+    - Added support for vidxden and vidbux. Please note that due to a bug in Plex a lot of videos from these providers may fail to play properly.
+    - Removed support for ufliq as no videos on LMWT have it listed as a provider.
+    - Moved all providers to use Plex's new URLService API. This will allow for easy sharing of providers between plugins and mean that providers which are supported by other plugins but not yet this one can be added with minimal changes.
