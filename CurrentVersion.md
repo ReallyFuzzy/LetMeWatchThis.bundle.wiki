@@ -1,4 +1,7 @@
-12.04.18.1
+12.05.01.1
 
     What's new:
-    - Fix for putlocker / sockshare when accessed via Laika / 9.5.x clients.
+    - Fix vidbux / vidxden.
+    - Fix DaClips / MovPod for certain videos.
+    - Add gorillavid as supported provider.
+    - Catch some common errors with putlocker to stop polluting logs. Will eventually be rolled out to other providers.
