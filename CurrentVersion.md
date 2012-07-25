@@ -1,6 +1,6 @@
 12.07.19.1
 
-    **** Update via the Unsupported App Store is currently broken due to a bug in Plex. 
+    **** Update via the Unsupported App Store is broken due to a bug in Plex. 
     **** You will need to update manually.
     What's new:
     - Fix for the following providers: youtube.
