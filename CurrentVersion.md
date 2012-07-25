@@ -1,5 +1,7 @@
 12.07.25.1
 
+****** Updating via Unsuported App Store is currently broken due to a bug in Plex. You will need to update manually *****
+
 What's new:
 - Fix for the following providers: youtube.
 - Add preference to show / hide unsupported providers.
