@@ -1,4 +1,4 @@
-12.07.19.1
+12.07.25.1
 
     **** Update via the Unsupported App Store is broken due to a bug in Plex. 
     **** You will need to update manually.
