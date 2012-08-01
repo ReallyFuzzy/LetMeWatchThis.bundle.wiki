@@ -1,4 +1,4 @@
-12.07.25.1
+12.07.28.1
 
     What's new:
     - Fix for the following providers: youtube.
