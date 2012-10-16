@@ -1,5 +1,4 @@
-12.08.01.1
+12.10.16.1
 
     What's new:
-    - New providers: MovShare, NovaMov, NowVideo, DivxStage, VideoWeed, UploadC
-    - Fix for Putlocker, Sockshare
+    - Recently Watched list: Keeps track of items you've recently watched and quickly lets you re-access any of the navigation levels used to watch that item. There's a couple of new preferences in the preference menu to go with this feature.
