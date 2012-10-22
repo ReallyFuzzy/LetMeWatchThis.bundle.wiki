@@ -1,12 +1,8 @@
-12.10.16.2
-
-    What's even newer:
-    - Fix search
+12.10.22.1
 
     What's new:
-    - Recently Watched list: Keeps track of items you've recently watched and quickly lets you re-access any of the navigation levels used to watch that item. There's a couple of new preferences in the preference menu to go with this feature.
-    - Featured section listing available in both top level and Genre navigation
+    - Watched / Unwatched indicator. Building up on the last release's Recently Watched list, the plugin can now show you whether you've previously watched an item or not. Comes with a new preference to control behaviour.
+    - Fix whereby some items would appear to have no source if one of providers for that item had changed its URL structure.
 
     In the next release:
-    - Favourites
-    - Watched / Unwatched indicator for TV Shows
+    - Favourites (1/2)
