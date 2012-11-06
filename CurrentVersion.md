@@ -1,6 +1,6 @@
 12.11.06.1
 
-    *** The Unsupported App Store (UAS) was recently broken. You will need to manually re-install the UAS before upgrading this plugin. See Plex's Plex Channel's Forums for more information ***
+    *** The Unsupported App Store (UAS) was recently broken. You will need to manually re-install the UAS before upgrading this plugin. See Plex's Plex Channel's Forum for more information ***
  
     What's new:
     - Meta data provider for TV Shows. If enabled, TV Shows will now retrieve additional meta data from TheTVDB.
