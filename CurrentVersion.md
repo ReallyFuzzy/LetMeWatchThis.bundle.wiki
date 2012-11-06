@@ -1,8 +1,11 @@
-12.10.26.1
+12.11.06.1
 
     What's new:
-    - Favourites! Add items you really like to your favourites and quickly jump back to them from the Favourites menu.
-    - "New Unwatched Item available" indicator for Favourite shows. If turned on for a Favourite, the plugin will regularly check to see if a new item is available and notify you if there is.
-    - Manually mark items as watched / unwatched.
-    - Ability to remove individual items from the Recently Watched list.
-    - Recently Watched list and the watched item list are now treated as separate lists.
+    - Meta data provider for TV Shows. If enabled, TV Shows will now retrieve additional meta data from TheTVDB.
+    - Matching option to enable / disable external 3rd party meta data retrieval. LMWT Item Page will always be scrapped for any additional info.
+    - iOS client (and possibly other as well) now correctly display whatever meta data has been found all the way down to the provider level.
+    - Bug fix that would lead to items appearing to have no available sources if the option to show disabled providers was on.
+
+    Next Time:
+    - Additional Notification options when new items are found from Favourites.
+    - Add Watched / Unwatched indicator at the season level.
