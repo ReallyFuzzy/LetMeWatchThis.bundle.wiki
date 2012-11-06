@@ -1,5 +1,7 @@
 12.11.06.1
 
+    *** The Unsupported App Store was recently broken. You will need to manually re-install the UAS before being able to upgrade this plugin. See Plex's Plex Channel's Forums for more information ***
+ 
     What's new:
     - Meta data provider for TV Shows. If enabled, TV Shows will now retrieve additional meta data from TheTVDB.
     - Matching option to enable / disable external 3rd party meta data retrieval. LMWT Item Page will always be scrapped for any additional info.
