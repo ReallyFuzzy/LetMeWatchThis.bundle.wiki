@@ -1,6 +1,6 @@
-13.08.28.1
+13.10.25.1
 
     What's new:
-    * Fix up trailers integration.
-    * Fix up source parsing.
-    * Fix up ShareSix to work with new transcoder where final url contained spaces.
+    * Fix up: VidHog, MovShare (and family), MovPod (and family), ShareSix
+    * New providers: BillionUploads, NOSVideo, TheFile
+    * Fix up meta data for movies.
