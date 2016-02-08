@@ -8,7 +8,9 @@ Install this older version and copy all the plugins from the folder you saved to
 
 Start the server and notice how fast it works now (once again).
 
-On your TV plex app, go to you name and down to settings and set video to "original" and "force" direct play, and audo to 4.1, and enable direct stream.
+On your TV plex app on TV, go to your name and down menu to settings and set video to <s>"original"</s> 12 Mbps 1080p, "force" direct play, and audio to 4.1, and enable direct stream.
+
+On Plex Media Serever (PMS) go to server setting and transcoder page set "Perfer faster encoding" and transcoder buffer to 100.
 
 NOW, if you do not get a direct stream and one that needs transcoded and you get buffering progress bar, pause play back for like 10 minutes so the temp files fill up (get a sandwich or take a shower)... then hit play.  This is because the transcoder hates streams... it wants the whole video local but will put up with streams, but just barley.  The newer versions of Plex Media Server are even more disrespectful of streams that are not direct play.
 
